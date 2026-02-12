@@ -1,0 +1,16 @@
+{
+    "google-iap": {
+        "title": "Google IAP",
+        "description": "Google Play In-App Purchase SDK integration plugin",
+        "panel": {
+            "title": "Google IAP Config"
+        },
+        "menu": {
+            "open": "Google IAP Config"
+        },
+        "builder": {
+            "inject": "Inject Google IAP",
+            "injectDesc": "Auto-copy Java files, inject Gradle dependency and AppActivity init code on build"
+        }
+    }
+}

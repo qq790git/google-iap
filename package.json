@@ -1,0 +1,50 @@
+{
+    "package_version": 2,
+    "version": "1.0.0",
+    "name": "google-iap",
+    "title": "i18n:google-iap.title",
+    "description": "i18n:google-iap.description",
+    "author": "Developer",
+    "editor": ">=3.8.0",
+    "main": "./dist/main.js",
+    "panels": {
+        "default": {
+            "title": "i18n:google-iap.panel.title",
+            "type": "dockable",
+            "main": "./dist/panels/default/index.js",
+            "size": {
+                "min-width": 400,
+                "min-height": 300,
+                "width": 500,
+                "height": 400
+            }
+        }
+    },
+    "contributions": {
+        "builder": "./dist/builder.js",
+        "menu": [
+            {
+                "path": "i18n:menu.extension",
+                "label": "i18n:google-iap.menu.open",
+                "message": "open-panel"
+            }
+        ],
+        "messages": {
+            "open-panel": {
+                "methods": ["openPanel"]
+            },
+            "copy-ts-to-project": {
+                "methods": ["copy-ts-to-project"]
+            }
+        }
+    },
+    "scripts": {
+        "build": "tsc -b",
+        "watch": "tsc -w"
+    },
+    "dependencies": {},
+    "devDependencies": {
+        "typescript": "^4.9.5",
+        "@types/node": "^18.0.0"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "google-iap": {
+        "title": "Google IAP",
+        "description": "Google Play 应用内购买 SDK 快速接入插件",
+        "panel": {
+            "title": "Google IAP 配置"
+        },
+        "menu": {
+            "open": "Google IAP 配置"
+        },
+        "builder": {
+            "inject": "注入 Google IAP",
+            "injectDesc": "构建时自动复制 Java 文件、注入 Gradle 依赖和 AppActivity 初始化代码"
+        }
+    }
+}
